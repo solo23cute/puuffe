@@ -1,11 +1,9 @@
-<div align="center">
+# Sprite Hollows: Puffles Rush (Native Android)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Native Android edition of **Sprite Hollows: Puffles Rush**, rewritten in **Kotlin**, **Jetpack Compose (Material 3)**, and **OpenGL ES 2.0**.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Features
+- **3D Endless Runner (`OpenGL ES 2.0`)**: Procedural multi-track worlds with 90-degree turning plazas, mine-cart canyons, river rafts, zip-lines, hollow portals, bosses, dynamic day/sunset/night lighting, and weather particle bursts.
+- **Puffle Universe & Companions**: 25 Puffle types, 13 rarities, 9 shiny treatments, 34 special variants, 368 total Puffles, evolution stages, elements, skills, and up to 5 orbiting in-run companions.
+- **Collection & Progression**: Local `SharedPreferences` + `kotlinx.serialization` persistence for currencies, 26 trails, 4 hoverboards, daily missions, Plinko special drops, daily & seasonal gifts, leaderboards, achievements, and lifetime stats.
+- **Controls & Audio**: Drag swipe/tap/double-tap controls, optional on-screen arrow buttons, accelerometer tilt steering (`SensorManager`), and `SoundPool` audio synthesis/playback.

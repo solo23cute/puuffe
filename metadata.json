@@ -1,0 +1,6 @@
+{
+  "name": "Puffles Rush",
+  "description": "Sprite Hollows Puffles Rush — 3D endless runner and Puffle collection game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
